@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: first-agent
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+
+embabel:
+  models:
+    default-llm: gpt-4.1-mini
+    llms:
+      researcher: gpt-4.1
+  agent:
+    logging:
+      personality: default
